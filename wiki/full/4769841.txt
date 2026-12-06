@@ -1,0 +1,160 @@
+A hybrid regime is a type of political system often created as a result of an incomplete democratic transition from an authoritarian regime to a democratic one (or vice versa). Hybrid regimes are categorized as having a combination of autocratic features with democratic ones and can simultaneously hold political repressions and regular elections. 
+According to some definitions and measures, hybrid regimes are commonly found in developing countries with abundant natural resources such as petro-states. 
+Scholars disagree about the durability of hybrid regimes. Some describe them as a persistent "gray zone" rather than a stage in a transition to democracy, while quantitative studies find that regimes combining democratic and autocratic features are less durable than either democracies or autocracies and more prone to civil war. Most competitive authoritarian regimes identified in the early 1990s subsequently either democratized or were replaced by new autocracies.
+There has been a rise in hybrid regimes since the end of the Cold War.
+The term hybrid regime arises from a polymorphic view of political regimes that oppose the dichotomy of autocracy or democracy. Modern scholarly analysis of hybrid regimes focuses attention on the decorative nature of democratic institutions (elections do not lead to a change of power, different media broadcast the government point of view, and the opposition in parliament votes the same way as the ruling party, among others). While most maintain a  veneer of democracy to appease international standards, some scholars contend these regimes deliberately imitate a full dictatorship to project strength and suppress internal dissent.
+Overall, there is no consensus among researchers about how hybrid regimes should be defined or measured. Accordingly, there is much disagreement about which countries are considered to be hybrid regimes, and any description of what typical hybrid regimes look like needs to be seen in the context of specific definitions and measures. Democratic backsliding is the primary  cause of the growth of hybrid regime typologies.
+
+
+== Definition ==
+Scholars vary on the definition of hybrid regimes based on their primary academic discipline. According to Christoph Mohamad-Klotzbach, "Some scholars argue that deficient democracies and deficient autocracies can be seen as examples of hybrid regimes, whereas others argue that hybrid regimes combine characteristics of both democratic and autocratic regimes." Scholars also debate if these regimes are in transition or are inherently a stable political system. In 1995, Terry Karl introduced the notion of a "hybrid" regime, which was simply defined as "combining democratic and authoritarian elements". According to Professor Matthijs Bogaards, hybrid types are: not diminished subtypes, since they do not lack the full development of a characteristic, but rather they exhibit a mixture of characteristics of both basic types, so that they simultaneously combine autocratic and democratic dimensions or institutions
+Pippa Norris defined hybrid regimes as:
+
+a system characterized by weak checks and balances on executive powers, flawed or even suspended elections, fragmented opposition forces, state restrictions on media freedoms, intellectuals, and civil society organizations, curbs on the independence of the judiciary and disregard for rule of law, the abuse of human rights by the security forces, and tolerance of authoritarian values.
+Henry E. Hale defined hybrid regimes as:
+
+ a political regime that combines some democratic and some autocratic elements in a significant manner. It is not, however, a mere half-way category: hybrid regimes have their own distinct dynamics that do not simply amount to half of what we would see in a democracy plus half of what we would see in an autocracy.
+Leonardo Morlino defined hybrid regimes as:
+
+a set of institutions that have been persistent, be they stable or unstable, for about a decade, have been preceded by authoritarianism, a traditional regime (possibly with colonial characteristics), or even a minimal democracy and are characterized by the break-up of limited pluralism and forms of independent, autonomous participation, but the absence of at least one of the four aspects of a minimal democracy
+Professor Jeffrey C. Isaac defined hybrid regimes as:
+
+Hybrid regimes have the common feature that they all have competition, although the political elite in power deliberately rearranges state regulations and the political arena so as to grant itself undue advantages.
+
+
+=== History ===
+
+The third wave of democratization from the 1970s onward has led to the emergence of hybrid regimes that are neither fully democratic nor fully authoritarian. Neither the concept of illiberal democracy nor the concept of electoral authoritarianism fully describes these hybrid regimes.
+
+Since the end of the Cold War, such regimes gradually outnumbered the classical dictatorships. Authoritarian regimes change, and when countries liberalize, limited elections tend to follow, sooner or later. "Liberal democracy" is often purported when, in fact, this process basically froze "halfway." In relation to regimes that were previously called "transitional" in the 1980s, the term hybrid regime began to be used. According to Thomas Carothers:the majority of "transitional countries" are neither completely dictatorial nor aspiring to democracy, and by and large they cannot be called transitional. They are located in the politically stable gray zone, changes in which may not take place for decades. Thus, he stated that hybrid regimes must be considered without the assumption that they will ultimately become democracies. These hybrid regimes were called semi-authoritarianism or electoral authoritarianism.
+Hybrid regimes have evolved to lean more authoritarian while keeping some democratic traits. One of the main issues with authoritarian rule is the ability to control the threats from the masses, and democratic elements in hybrid regimes can reduce social tension between the masses and the elite. After the third wave of democratization, some regimes became stuck in the transition to democracy, causing the creation of weak democratic institutions. This results from a lack of institutional ownership during critical points in the transition period leading the regime into a gray zone between democracy and autocracy.
+These developments have caused some scholars to believe that hybrid regimes are not poorly functioning democracies, but rather new forms of authoritarian regimes. Defective democratic stability is an indicator to explain and measure these new forms of autocracies. Additionally, approval ratings of political leaders play an important role in these types of regimes, and democratic elements can drive up the ratings of a strongman leader, creating a tool not utilized previously. As of the 2020s, 'hybrid regime' is a term used to explain a growing field of political development where authoritarian leaders incorporate elements of democracy that stabilize their regimes.
+
+
+== Indicators ==
+
+According to Guillermo O'Donnell, Philippe C. Schmitter, Larry Diamond, and Thomas Carothers, signs of a hybrid regime include:
+
+The presence of external attributes of democracy (elections, multi-party system, legal opposition).
+A low degree of representation of the interests of citizens in the process of political decision-making (incapacity of associations of citizens, for example, trade unions, or that they are in state control).
+A low level of political participation.
+The declarative nature of political rights and freedoms (formally, there is in fact difficult implementation).
+A low level of trust in political institutions by its citizenry.
+
+
+=== Transition types ===
+
+
+==== Autocratization ====
+
+
+==== Democratization ====
+
+
+== Measurement ==
+
+There are various democratic freedom indices produced by academic researchers and intergovernmental non-governmental organizations that publish assessments of the world's political systems, according to their own definitions, and many of them include measures of hybrid regimes. However, because these various indices use different definitions and methods, they often disagree on which countries should be classified as hybrid regimes.
+
+
+=== Democracy Index ===
+
+According to the Democracy Index compiled by the Economist Intelligence Unit, there are 34 hybrid regimes, representing approximately 20% of countries, encompassing 17.2% to 20.5% of the world's population. The EIU Democracy Index is "based on ratings across 60 indicators, grouped into five categories: electoral process and pluralism, civil liberties, the functioning of government, political participation, and political culture." The Democracy Index defines hybrid regimes with the following characteristics:
+
+Electoral fraud or irregularities occur regularly
+Pressure is applied to political opposition
+Corruption is widespread and rule of law tends to be weak
+Media is pressured and harassed
+There are issues in the functioning of governance
+
+As of 2024, the countries considered hybrid regimes by the "Democracy Index" are:
+
+
+=== Global State of Democracy Report ===
+According to the "Global State of Democracy Report" by International Institute for Democracy and Electoral Assistance (IDEA), there are twenty hybrid regimes. International IDEA compiles data from 12 different sources, including expert surveys and observational data, which includes the extent to which voting rights are inclusive. IDEA defined hybrid regimes as:
+
+combining elements of authoritarianism with democracy ... These often adopt the formal characteristics of democracy (while allowing little real competition for power) with weak respect for basic political and civil rights
+As of 2021 the countries considered hybrid regimes by the "Global State of Democracy Report" are:
+
+
+=== V-Dem Democracy Indices ===
+
+The V-Dem Democracy Indices compiled by the V-Dem Institute at the University of Gothenburg classify all political regimes worldwide into four primary types. The two intermediate categories, electoral autocracies and electoral democracies, lie in between the most democratic (liberal democracy) and most autocratic (closed autocracy). In 2016, there were 118 countries in the electoral democracy and autocracy categories, and in 2021 there were 115. The 115 countries in 2021 consisted of about 60% of the world's population.
+
+
+=== Freedom House ===
+
+Freedom House measures the level of political and economic governance in 29 countries from Central Europe to Central Asia. Freedom House assigns "scores to countries and territories across the globe on 10 indicators of political rights (e.g., whether there is a realistic opportunity for opposition parties to gain power through elections) and 15 indicators of civil liberties (e.g., whether there is a free and independent media)." Freedom House classifies transitional or hybrid regimes as:
+
+Countries that are typically electoral democracies where democratic institutions are fragile and substantial challenges to the protection of political rights and civil liberties exist
+In 2024, Freedom House classified 11 of 29 countries analyzed as "Transitional or Hybrid Regimes":
+
+
+== Characteristics ==
+
+
+=== Human rights ===
+The instability of anocratic regimes causes human rights violations to be significantly higher within anocracies than democratic regimes. According to Maplecroft's 2014 Human Rights Risk Atlas, eight of the top ten worst human-rights-violating countries are anocracies. In addition, the report categorized every current anocracy as "at risk" or at "extreme risk" of human rights offenses.
+The high correlation between anocratic regimes and human rights abuses denotes the nonlinear progression in a country's transition from an autocracy to a democracy. Generally, human rights violations substantially decrease when a certain threshold of full democracy is reached. However, human rights abuses tend to remain the same or even to increase as countries move from an autocratic to an anocratic regime.
+During the revolutions of the Arab Spring, Libya, Egypt, and Yemen, all of the countries made relative progress towards more democratic regimes. With many of the authoritarian practices of their governments remaining, those states currently fall under the category of anocracies. They are also listed as some of the most extreme human-rights-violating countries in the world. The violations include torture, police brutality, slavery, discrimination, unfair trials, and restricted freedom of expression. Research has shown that political protests, such as those that occurred during the Arab Spring, generally lead to an increase in human right violations, as the existing government tries to retain power and influence over governmental opposition. Therefore, transitioning governments tend to have high levels of human rights abuses.
+In its annual Freedom in the World report, Freedom House scored states' violations of civil liberties on a seven-point scale, with a score of seven representing the highest percentage of violations. Freedom House defined civil liberty violations as the infringement of freedom of expression, associational and organizational rights, rule of law, and individual rights. Most consolidated democracies received scores of one, but almost all anocracies were scored between four and six because of the high percentage of civil liberties violations in most anocratic regimes.
+
+
+=== Violence ===
+Statistics show that anocracies are ten times more likely to experience intrastate conflict than democracies and twice as likely as autocracies. One explanation for the increase in violence and conflict within anocracies is a hypothesis known as More Murder in the Middle (MMM). The hypothesis argues that the unstable characteristics of anocratic regimes, which include the presence of divided elites, inequality, and violent challengers who threaten the legitimacy of the current social order, cause governing elites to resort to much more political repression or state terror than do democratic or authoritarian regimes. That leads to high levels of what are termed "life-integrity violations", which include state-sponsored genocide, extrajudicial executions, and torture.
+State life-integrity violations can be categorized as acts of state terror. Acts of terrorism by both governmental and outside groups are generally higher in transitioning anocratic governments than in either democratic or authoritarian regimes. Harvard Public Policy Professor Alberto Abadie argues that the tight control of an authoritarian regime is likely to discourage terrorist activities in the state. However, without the stability of a clear authoritarian rule or a consolidated democracy, anocracies are more open and susceptible to terrorist attacks. He notes that in Iraq and previously Spain and Russia, transitions from an authoritarian regime to a democracy were accompanied by temporary increases in terrorism.
+According to the political terror scale (PTS), a data set that ranks state sponsored violence on a five-point scale, almost every anocracy is ranked as having a score between three and five. On the scale, a score of three indicates that in a state, "there is extensive political imprisonment, or a recent history of such imprisonment. Execution or other political murders and brutality may be common. Unlimited detention, with or without a trial, for political views is accepted." States are ranked as a four when "civil and political rights violations have expanded to large numbers of the population. Murders, disappearances and torture are a common part of life. In spite of its generality, on this level terror affects those who interest themselves in politics or ideas." Scores of five are given to states if "terror has expanded to the whole population. The leaders of these societies place no limits on the means or thoroughness with which they pursue personal or ideological goals." Although only eleven states were given scores of five in the 2012 Political Terror Scale report, four of those states, the Democratic Republic of the Congo, Eritrea, Somalia, and Sudan, were classified by the Polity data series as anocracies.
+
+
+=== Civil war ===
+There are differing views on whether or not anocracy leads to civil war. It is debated whether or not transitions between government regimes or political violence lead to civil war.
+Civil wars in unstable countries are usually the outcome of a country's inability to meet the population's demands. The inability of the state to provide for the needs of the population leads to factionalism within the country. When factions are not able to get what they want, they take up arms against the state. Political scientist Barbara F. Walter has written that anocratic states are most at risk of civil war, with formerly dominant political groups more likely to start them than poorer and weaker groups.
+Former democracies that transition to anocracy have a greater risk of being embroiled in civil conflict. The population's awareness of what rights they had as a democratic society may compel them to fight to regain their rights and liberties. On the other hand, autocracies that transition into anocracies are less likely to break out in civil war. Not all anocracies are unstable. There are many countries that are stable but are classified as anocracies, such as Russia. It is the transitional qualities associated with some anocracies that are predictive of civil conflict. The magnitude of the transition also affects the probability of a civil conflict. The higher the magnitude of the transition, the higher the likelihood of civil war.
+However, some international relations experts use the Polity data series in the formulation of their hypothesis and study, which presents a problem because the Polity IV system uses violence and civil war as factors in its computation of a country's Polity score. Two components, "the degree of institutionalization, or regulation, of political competition", and "the extent of government restriction on political competition", are problematic to use in any study involving Polity IV and civil war in anocratic governments. In the numeric rating system of one of these parts of Polity IV, unregulated, "may or may be characterized by violent conflict among partisan groups." The other component states that "there are relatively stable and enduring political groups – but competition among them is intense, hostile, and frequently violent." The only thing that can be deduced concretely is that political violence tends to lead to civil war. There is no solid evidence to support that political institutions in an anocracy lead to civil war.
+
+
+=== Broadness and complexity ===
+While the first three characteristics capture the instability of anocracies, another feature of anocratic regimes is their broad descriptiveness. Anocracy describes a regime type with a mix of institutional characteristics that either constrains or promotes the democratic process, "encapsulating a complex category encompassing many institutional arrangements". Although anocracies demonstrate some capacity for civil society and political participation, their autocratic and democratic counterparts show considerably more or less capabilities.
+
+
+== Typology ==
+
+Scholars organize hybrid regimes into several key sub-types and typologies based on where they fall in the "grey zone" between full democracies and closed autocracies.
+
+
+=== Electoral authoritarianism ===
+Electoral authoritarianism means that democratic institutions are imitative and, due to numerous systematic violations of liberal democratic norms, in fact adhere to authoritarian methods. Electoral authoritarianism can be competitive and hegemonic, and the latter does not necessarily mean election irregularities. A. Schedler calls electoral authoritarianism a new form of authoritarian regime, not a hybrid regime or illiberal democracy. Moreover, a purely authoritarian regime does not need elections as a source of legitimacy, while non-alternative elections, appointed at the request of the ruler, are not a sufficient condition for considering the regime conducting them to be hybrid.
+
+
+=== Illiberal democracy ===
+
+
+=== Dominant-party system ===
+
+
+=== Delegative democracy ===
+
+
+=== Dictablanda ===
+
+
+=== Guided democracy ===
+
+
+=== Liberal autocracy ===
+
+
+=== Anocracy or semi-democracy ===
+
+The authors of the Polity data series use the term "anocracy" for hybrid regimes in general, and for "cases where the regime cannot be easily identified, such as during interregnum, interruption, or transition." The word anocracy is also used for hybrid regimes by some other authors, using definitions including a "regime that mixes democratic with autocratic features", and "a regime that permits some means of participation through opposition group behavior, but that has incomplete development of mechanisms to redress grievances". The term "semi-democratic" is also used for hybrid regimes.
+Use of the word "anocracy" in English dates back to 1949, when R. F. C. Hull coined the term in his English translation of Martin Buber's 1946 work Pfade in Utopia (Paths in Utopia):
+
+We see particularly clearly here that Kropotkin is ultimately attacking not State-order as such but only the existing order in all its forms; that his "anarchy", like Proudhon's, is in reality "anocracy" (ἀκρατία); not absence of government but absence of domination.
+Buber's original German text used the word Akratie, a modern neoclassical compound formed from the privative prefix a- ('without') and -kratie ('rule, power, domination'), which Buber used in the sense of "absence of domination" or "non-domination". Hull chose to translate Akratie as "anocracy", inventing an English equivalent. In doing so, Hull also inserted the Ancient Greek word ἀκρατία akratia into parentheses, even though this word does not appear in Buber's original and in classical Greek actually means "lack of self-control" or "incontinence", not "absence of domination".
+
+
+=== Defective democracy ===
+
+
+=== Competitive authoritarian regimes ===
+Competitive authoritarianism is a hybrid regime structure and a subtype of authoritarianism. This regime type was defined to encapsulate states that contain formal democratic institutions that rulers view as the principal means of obtaining and exercising legitimate political authority against real opposition and other semblances of democratic political society, in which officials violate election freedom and fairness in order to retain power. The officials interfere with opposition organisations, failing to respect minimum conventional standards of democracy.
+Three main instruments are used within competitive authoritarian regimes to maintain political power: the self-serving use of state institutions (regarding abuses of electoral and judicial institutions such as voter intimidation and voter fraud); the overuse of state resources (to gain influence and/or power over proportional representation media and use legal resources to disturb constitutional change); and the disruption of civil liberties (such as freedom of speech/press and association). In the post-Soviet era, continuing into the 2010s, the number of competitive authoritarian regimes increased.
