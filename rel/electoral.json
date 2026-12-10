@@ -29,7 +29,7 @@
 "1895188":[["media","youtuber",76,"Barack Obama",1],["media","youtuber",4496,"Mitt Romney",1],["know","historian",182788,"Newt Gingrich",1],["history","historian",182788,"Newt Gingrich",1],["arch","buildingtype",3947,"House",1],["media","youtuber",469139,"Grace Napolitano",2]],
 "7892464":[["arch","buildingtype",3947,"House",1]],
 "5420189":[["arch","buildingtype",3947,"House",1],["know","country",16,"Canada",1],["know","country",801,"Israel",1]],
-"1686629":[["know","tool",40847,"Scissors",1]],
+"1686629":[["know","tool",40847,"Scissors",1],["trades","handtool",40847,"Scissors",1]],
 "3682992":[["know","country",145,"United Kingdom",1],["know","island",22890,"Ireland",1]],
 "5038645":[["know","concept",33481,"Arrow's impossibility theorem",1]],
 "18589086":[["know","island",16635,"Guam",1]],
